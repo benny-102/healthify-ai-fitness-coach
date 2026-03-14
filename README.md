@@ -1,6 +1,34 @@
 # AI WhatsApp Fitness Coach (Healthify)
 
+![Python](https://img.shields.io/badge/Python-3.10-blue)
+![FastAPI](https://img.shields.io/badge/API-FastAPI-green)
+![LLM](https://img.shields.io/badge/LLM-LLaMA-orange)
+![Platform](https://img.shields.io/badge/Platform-WhatsApp-purple)
+
+
 Healthify is an **AI-powered WhatsApp fitness and nutrition assistant** designed to provide personalized health guidance tailored to Nigerian lifestyles.
+
+---
+
+## Table of Contents
+
+- [Project Overview](#project-overview)
+- [Key Features](#key-features)
+- [System Architecture](#system-architecture)
+- [Project Structure](#project-structure)
+- [How the System Works](#how-the-system-works)
+- [Setup](#setup)
+- [Environment Variables](#environment-variables)
+- [Running the Server](#running-the-server)
+- [Example Conversation Flow](#example-conversation-flow)
+- [Example Chat Screenshots](#example-chat-screenshots)
+- [Limitations](#limitations)
+- [Potential Applications](#potential-applications)
+- [Technologies Used](#technologies-used)
+- [Author](#author)
+
+---
+
 
 The system allows users to interact through WhatsApp and receive guidance on:
 
@@ -281,4 +309,6 @@ The goal is to make **health guidance more accessible through everyday messaging
 **Benny Adenugba-Omonubi**  
 AI / Machine Learning Developer
 
-This project was developed as part of my exploration into building **AI-powered conversational agents that integrate machine learning with real-world messaging platforms.**
+This project was developed as part of my exploration into building **AI-powered conversational agents that integrate large language models with real-world messaging platforms**.
+
+With a background in **Physiology**, I am particularly interested in how AI systems can support health, wellness, and human-centered applications, while continuing to explore broader machine learning and AI engineering problems.
