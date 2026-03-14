@@ -10,8 +10,19 @@ Healthify is an **AI-powered WhatsApp fitness and nutrition assistant** designed
 
 ---
 
+## Demo
+
+Example WhatsApp interaction with the Healthify assistant.
+
+![Chat Example 1](screenshots/chat_example1.png)
+
+![Chat Example 2](screenshots/chat_example2.png)
+
+---
+
 ## Table of Contents
 
+- [Demo](#demo)
 - [Project Overview](#project-overview)
 - [Key Features](#key-features)
 - [System Architecture](#system-architecture)
